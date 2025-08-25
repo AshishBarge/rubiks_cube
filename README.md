@@ -1,1 +1,1 @@
-# rubiks_cube
+# rubiks-cube-solver
